@@ -1,0 +1,27 @@
+#links {
+    text-align: right;
+    margin: 10px 15px;
+}
+
+img {
+    width: 300px;
+    display: block;
+    margin: 150px auto 20px auto;
+}
+
+form {
+    text-align: center;
+}
+
+input {
+    font-size: 16px;
+    font-family: sans-serif;
+    padding: 10px 15px;
+    margin: 10px 5px;
+}
+
+#mysearchbar {
+    width: 500px;
+    border-radius: 25px;
+    border: 1px solid gray;
+}
